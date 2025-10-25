@@ -1,0 +1,107 @@
+/* PROJECT INFINITY — Dark Theme */
+
+:root {
+  --bg: #0f0f0f;
+  --text: #e0e0e0;
+  --accent: #4da3ff;
+  --office: #f58220;
+  --card: #1a1a1a;
+  --border: #333;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.logo-container {
+  margin-top: 2rem;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+h3 {
+  margin-top: 2rem;
+  color: var(--accent);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.btn {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  color: var(--accent);
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn.office {
+  border-color: var(--office);
+  color: var(--office);
+}
+
+.btn.office:hover {
+  background: var(--office);
+  color: #fff;
+}
+
+footer {
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  padding: 1rem;
+  color: #999;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
